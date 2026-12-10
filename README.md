@@ -44,12 +44,12 @@
 
   <p>
     <sub><strong>Backend & Database</strong></sub><br /><br />
-    <img src="https://skillicons.dev/icons?i=java,cs,mysql" height="44" alt="Backend and Database" />
+    <img src="https://skillicons.dev/icons?i=java,py,cs,mysql,sqlite" height="44" alt="Backend and Database" />
   </p>
 
   <p>
     <sub><strong>Frontend & Tools</strong></sub><br /><br />
-    <img src="https://skillicons.dev/icons?i=html,css,js,git,github,figma" height="44" alt="Frontend and Tools" />
+    <img src="https://skillicons.dev/icons?i=html,css,js,git,github,idea,figma" height="44" alt="Frontend and Tools" />
   </p>
 
 </div>
