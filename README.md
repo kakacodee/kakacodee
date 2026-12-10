@@ -1,22 +1,47 @@
-<h1>👋 Hi, I’m Kauã Santos </h1>
+<div align="center">
 
-<h2>About me:</h2>
-<li> <h3>👀 I’m interested in developing and creating systems</h3></li>
-<li> <h3>🌱 I’m currently learning <em>Java</em></h3></li>
-<li> <h3>💞️ I’m looking to collaborate on good projects and help startups </h3></li>
+  <h1>Kauã Santos</h1>
+  <p>
+    <strong>Software Developer</strong> • Systems Architecture & Backend Enthusiast
+  </p>
 
-<h2>🛠 Tech Stack:</h2>
-<li><h3>Frontend: HTML, CSS, JavaScript</h3></li>
-<li><h3>Backend: Java, C# </h3></li>
-<li><h3>Database: MySQL</h3></li>
-<li><h3>Tools: Git, GitHub, Figma</h3></li>
+  <p>
+    <a href="https://kakacodee.github.io/portfolioProfissional/">
+      <img src="https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+    </a>
+    <a href="https://www.linkedin.com/in/kauãs">
+      <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    </a>
+    <a href="mailto:kauasouza.santos04@gmail.com">
+      <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    </a>
+  </p>
 
-<h2>📫 Contact: </h2>
-<li><a href="https://mail.google.com/mail/?view=cm&fs=1&to=kauasouza.santos04@gmail.com">📧 Email: kauasouza.santos04@gmail.com</a></li>
-<li><a href="www.linkedin.com/in/kauãs">💼 LinkedIn: Kauã Santos</a></li>
-<li><a href="https://kakacodee.github.io/portfolioProfissional/">🌐 Portfolio</a></li>
-</ul>
-<!---
-kakacodee/kakacodee is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+</div>
+
+<br />
+
+### About
+
+Focused on designing and building reliable software systems. Currently deepening my expertise in **Java** and backend engineering, looking to collaborate on impactful projects and early-stage startups.
+
+<br />
+
+### Tech Stack
+
+<div align="left">
+
+| Domain | Technologies |
+| :--- | :--- |
+| **Backend** | ![Java](https://img.shields.io/badge/Java-18181B?style=flat-square&logo=openjdk&logoColor=white) ![C#](https://img.shields.io/badge/C%23-18181B?style=flat-square&logo=csharp&logoColor=white) |
+| **Frontend** | ![HTML5](https://img.shields.io/badge/HTML5-18181B?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-18181B?style=flat-square&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-18181B?style=flat-square&logo=javascript&logoColor=white) |
+| **Database** | ![MySQL](https://img.shields.io/badge/MySQL-18181B?style=flat-square&logo=mysql&logoColor=white) |
+| **Tools** | ![Git](https://img.shields.io/badge/Git-18181B?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-18181B?style=flat-square&logo=github&logoColor=white) ![Figma](https://img.shields.io/badge/Figma-18181B?style=flat-square&logo=figma&logoColor=white) |
+
+</div>
+
+<br />
+
+<div align="center">
+  <sub>Open to collaborations and new opportunities — feel free to reach out.</sub>
+</div>
